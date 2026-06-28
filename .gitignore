@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+build
+dist
+tmp
+.codex
+logs
+screenshots
+.env*
+*.log
